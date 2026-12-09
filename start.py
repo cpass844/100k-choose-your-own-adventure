@@ -1,5 +1,4 @@
 from os import system
-from rich import print
 
 system("clear||cls")
 
