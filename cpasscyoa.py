@@ -27,14 +27,14 @@ if password == "1234":
                 print("Lamian! Good choice! You walk out with your fresh hand-pulled noodles, ready to devour them!")
             elif choice1_3 == "spaghetti":
                 print("Oh my goodness... you get a call from your bank. That was incredibly greedy and irresponsible of you. To be continued.. Pt. 2 titled \"Cameron and Hanson's financial advisory ventures\"")
-            elif choice1_3 != "soba" or "lamian" or "spaghetti":
+            else:
                 print(f"Sorry, we don't have {choice1_3} in stock! Have a nice day!")
         if choice1_2 == "2":
             print("You sprint into the noodle factory, but there is a fork in the road. On your left seems to be the massive noodle mixers, and on your right you see the oven area.\nWill you go right or left?")
             choice1_4 = input("Pick a direction!:").lower()
             if choice1_4 == "left":
-                print("You head towards the dough mixing area, but slip on some loose lamian on the floor. You are tragically sent flying into the mixer, and we will let your imagination fill in the rest. Maybe next time you could be a peaceful, unproblematic noodle fanatic.")
-            if choice1_4 == "right":
+                print("You head towards the dough mixing area, but slip on some loose lamian on the floor. You are tragically sent flying into the mixer, and we will let your imagination fill in the rest. To be continued in Pt. 2: Cameron and Hanson's injury law firm")
+            elif choice1_4 == "right":
                 print("You head to the right, towards the oven area. There is nowhere to go except burning hot ovens. You are cornered from all sides, and are arrested. But hey, at least you get some lamian in the back of the cop car!")
 
     if choice1 == "2":
